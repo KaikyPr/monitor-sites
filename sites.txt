@@ -1,0 +1,5 @@
+# Um site por linha. Formato: nome;url
+# Linhas que começam com # são ignoradas.
+Google;https://www.google.com
+GitHub;https://github.com
+Site inexistente;https://esse-site-nao-existe-123456.com
